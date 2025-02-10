@@ -62,6 +62,7 @@ export enum DeadDataTrackerOptions {
 	"BroadcastTheNet" = "BroadcastTheNet",
 	"PassThePopcorn" = "PassThePopcorn",
 	"Other" = "Other",
+	"OtherPrivate" = "OtherPrivate",
 }
 export type DeadDataRecord = {
 	infoHash: string
@@ -107,6 +108,7 @@ export enum TorrentsTrackerOptions {
 	"BroadcastTheNet" = "BroadcastTheNet",
 	"PassThePopcorn" = "PassThePopcorn",
 	"Other" = "Other",
+	"OtherPrivate" = "OtherPrivate",
 }
 export type TorrentsRecord<Tfiles = { length: number, name: string }[]> = {
 	dualAudio?: boolean

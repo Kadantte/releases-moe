@@ -66,6 +66,7 @@ export async function fromTorrentList () {
 export const TRACKER_URL_MAP: Record<TorrentsTrackerOptions, string> = {
   [TorrentsTrackerOptions.Nyaa]: 'https://nyaa.si/view/',
   [TorrentsTrackerOptions.Other]: 'https://example.com/',
+  [TorrentsTrackerOptions.OtherPrivate]: 'https://example-pt.com/',
   [TorrentsTrackerOptions.AnimeBytes]: 'https://animebytes.tv',
   [TorrentsTrackerOptions.AniDex]: 'https://anidex.info/torrent/',
   [TorrentsTrackerOptions.RuTracker]: 'https://rutracker.org',
@@ -81,6 +82,7 @@ export const TRACKER_URL_MAP: Record<TorrentsTrackerOptions, string> = {
 export const URL_TRACKER_MAP = Object.fromEntries(Object.entries(TRACKER_URL_MAP).map(([key, value]) => [value, key])) as Record<string, TorrentsTrackerOptions>
 
 export const PRIVATE_TRACKERS = [
+  TorrentsTrackerOptions.OtherPrivate,
   TorrentsTrackerOptions.AnimeBytes,
   TorrentsTrackerOptions.BeyondHD,
   TorrentsTrackerOptions.Aither,
